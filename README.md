@@ -26,3 +26,7 @@ jupyter lab
 ```
 
 Open [FinalProject_AUSWeather.ipynb](FinalProject_AUSWeather.ipynb) and run all cells in order. The data cell downloads the [course CSV](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/_0eYOqji3unP1tDNKWZMjg/weatherAUS-2.csv) when a local copy named `weather.csv` is absent. The notebook retains its original course attribution and exercise prompts.
+
+## Check the experiment
+
+Run `python verify_notebook.py` in the same environment. It executes a copy of every cell in a fresh kernel, then checks the targets against the original next-day observations, verifies that the split has no overlapping rows and compares both models to the majority baseline. Your saved notebook stays unchanged. [GitHub Actions](.github/workflows/verify.yml) also verifies the downloaded CSV against the reference checksum.
